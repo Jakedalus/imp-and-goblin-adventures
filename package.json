@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@netlify/vite-plugin": "^3.0.1",
-    "@react-router/dev": "^8.5.1",
+    "@react-router/dev": "^8.5.3",
     "@tailwindcss/vite": "^4.2.2",
     "@types/node": "^22",
     "@types/react": "^19.2.18",
