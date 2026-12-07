@@ -1,0 +1,31 @@
+{
+  "questName": "The Dungeon",
+  "questLocation": "the dungeon",
+  "questDate": "",
+  "adventures": [
+    {
+      "adventureName": "entrance",
+      "adventureLocation": "dungeon entrance",
+      "caption": "The entrance to the dungeon. We had to deal with The Beast.",
+      "file": "app/pics/campaigns/into-the-dungeon/the-dungeon/entrance.jpg"
+    },
+    {
+      "adventureName": "hallway",
+      "adventureLocation": "dungeon hallway",
+      "caption": "The hallway after we got in.",
+      "file": "app/pics/campaigns/into-the-dungeon/the-dungeon/hallway.jpg"
+    },
+    {
+      "adventureName": "pov",
+      "adventureLocation": "dungeon interior",
+      "caption": "Our POV with HUD while adventuring!",
+      "file": "app/pics/campaigns/into-the-dungeon/the-dungeon/pov.jpg"
+    },
+    {
+      "adventureName": "light",
+      "adventureLocation": "dungeon interior",
+      "caption": "A weird flicker...",
+      "file": "app/pics/campaigns/into-the-dungeon/the-dungeon/light.jpg"
+    }
+  ]
+}

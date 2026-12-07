@@ -1,0 +1,22 @@
+.shadowdragon {
+  color: white;
+  background: #141c45;
+  padding: 12px 20px 12px 19px;
+  border-radius: 10px;
+  border-image-slice: 9 15 9 14;
+  border-image-width: 9px 15px 9px 14px;
+  border-image-outset: 1px;
+  border-image-repeat: stretch round;
+  border-style: solid;
+  border-color: transparent;
+  image-rendering: pixelated;
+  border-image-source: url("/app/routes/campaigns.into-the-dungeon/shadowdragon.png");
+}
+
+.adventure {
+  margin-bottom: 10px;
+}
+
+.large {
+  width: 500px;
+}
